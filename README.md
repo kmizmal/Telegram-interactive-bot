@@ -1,11 +1,13 @@
 # Telegram interactive bot (Telegram 双向机器人)
 
+> zmal 自用分支
+
 ## 一、简介
 
 Telegram的开源双向机器人。避免垃圾信息；让被限制的客户可以顺利联系到你。
 支持后台多客服。在后台群组，可以安排多个客服以同一个机器人身份持续和客户沟通。
 
-[English](https://github.com/kmizmal/Telegram-interactive-bot/blob/master/README.en.md) | [示例机器人](https://t.me/CustomerConnectBot) | [示例后台](https://t.me/MiHaCMSGroup)
+[English](https://github.com/kmizmal/Telegram-interactive-bot/blob/master/README.en.md) | [示例机器人](https://t.me/kmizmal_bot) 
 
 （ps：和示例机器人说话后，去后台看看，就大概知道原理了）
 
@@ -50,9 +52,6 @@ Telegram的开源双向机器人。避免垃圾信息；让被限制的客户可
 
 ## 三、部署运行
 
-> 本次 uv / systemd / Docker 工程化迁移的依赖升级与验证记录见
-> [MIGRATION_NOTES.md](MIGRATION_NOTES.md)。
-
 ### 1. 修改env
 
 打开`.env_example`，将自己机器人的Token、账号的API_ID/HASH、管理群组ID和管理员ID补全。
@@ -69,10 +68,6 @@ uv sync
 > 需要先安装 [uv](https://docs.astral.sh/uv/getting-started/installation/)（推荐：`curl -LsSf https://astral.sh/uv/install.sh | sh`）
 
 ### 3. 执行
-
-> 从旧版本升级已有数据库时，先停服备份，再按
-> [`deploy/README.md`](deploy/README.md) 执行 `python -m db.database`、两个幂等迁移和
-> 旧 `PicklePersistence` 验证码状态导入；新安装可跳过旧状态导入。
 
 #### 3.1 普通执行
 
